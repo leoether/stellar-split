@@ -75,7 +75,7 @@ hanya dipakai script seed demo, tidak masuk bundel browser.
   memo diubah tidak akan tertandai otomatis.
 - Cek Horizon membaca 100 pembayaran terakhir ke alamat penerima, cukup
   untuk patungan kecil, bukan untuk alamat dengan ribuan transaksi.
-- Deploy live dan repo publik menyusul sebelum submit, dist statis siap. Tombol demo satu klik untuk juri
+- Live demo https://leoether.github.io/stellar-split/ sudah live. Tombol demo satu klik untuk juri
   sudah ada: memuat patungan contoh tetap 30 XLM ke alamat testnet contoh,
   peserta pertama bermemo `SS-DEMO21-1` sudah lunas on-chain sehingga cek
   Horizon langsung menampilkan LUNAS plus bukti tx tanpa juri perlu wallet,
