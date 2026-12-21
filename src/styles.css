@@ -1,0 +1,27 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #0b1020; color: #eef1ff; }
+main { max-width: 960px; margin: 0 auto; padding: 24px 16px 48px; }
+header h1 { font-size: 2.4rem; margin: 8px 0; }
+.badge { display: inline-block; background: #1d2a52; padding: 4px 12px; border-radius: 999px; }
+.card { background: #141b33; border: 1px solid #26325e; border-radius: 16px; padding: 20px; margin: 20px 0; }
+form { display: grid; gap: 14px; }
+label { display: grid; gap: 6px; font-weight: 600; }
+input, textarea, select { padding: 10px 12px; border-radius: 10px; border: 1px solid #33427a; background: #0b1020; color: inherit; font: inherit; }
+button, .button { padding: 10px 16px; border-radius: 10px; border: 0; background: #5b8cff; color: #fff; font: inherit; font-weight: 700; cursor: pointer; text-decoration: none; }
+button.ghost { background: transparent; border: 1px solid #5b8cff; color: #9db9ff; }
+.row { display: flex; gap: 10px; align-items: center; }
+.row.wrap { flex-wrap: wrap; }
+.error { color: #ff9d9d; }
+.status { color: #9db9ff; }
+.progress { height: 14px; background: #0b1020; border-radius: 999px; overflow: hidden; margin: 12px 0 20px; }
+.progress div { height: 100%; background: #37d67a; transition: width .4s; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.person { background: #0b1020; border: 1px solid #26325e; border-radius: 14px; padding: 16px; text-align: center; }
+.person.paid { border-color: #37d67a; }
+.share { font-size: 1.5rem; font-weight: 800; margin: 4px 0; }
+.qr { width: 180px; height: 180px; background: #fff; border-radius: 10px; }
+.lunas { color: #37d67a; font-weight: 800; font-size: 1.2rem; }
+.belum { color: #b9c4e8; }
+a { color: #9db9ff; }
+code { word-break: break-all; }
+footer { color: #b9c4e8; }
